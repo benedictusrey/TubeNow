@@ -9,8 +9,8 @@ private implementation behind them. The format follows
 ### Added
 
 - The first public TubeNow release for focused YouTube playback.
-- Electron and Tauri installers for Windows x64, macOS Intel x64, macOS Apple
-  Silicon arm64, and Linux x64.
+- Electron and Tauri installers for Windows x64 and ARM64, macOS universal,
+  and Linux x86_64 and ARM64.
 - Persistent local sign-in, tray behavior, fullscreen controls, Shorts
   navigation, local Shields, protection status, and optional downloads.
 - A 1080p default playback target for quicker starts, while higher quality
