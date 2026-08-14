@@ -48,10 +48,8 @@
 | [TubeNow v1.0.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.0.0) | `v1.0.0` |
 
 The release page contains separate Electron and Tauri installers. Every asset
-includes its shell, operating system, and architecture in the filename.
-Windows and Linux use separate x64 and ARM64 packages. macOS uses one
-universal package containing both Intel and Apple Silicon binaries. There is
-no single installer that covers Windows, macOS, and Linux together.
+includes its shell, operating system, and architecture in the filename. There
+is no universal package in v1.0.0.
 
 ## Overview
 
@@ -116,14 +114,10 @@ For a side-by-side summary, see [Choosing a TubeNow build](docs/PLATFORM_GUIDE.m
 
 1. Open the [GitHub Releases](https://github.com/benedictusrey/TubeNow/releases)
    page.
-2. Choose an installer whose name starts with the required shell, operating
-   system, and architecture:
-   - Windows on Intel or AMD: `...-windows-x64-`.
-   - Windows on ARM: `...-windows-arm64-`.
-   - macOS on Intel or Apple Silicon: `...-macos-universal-`.
-   - Linux x86_64: `...-linux-x64-`.
-   - Linux ARM64: `...-linux-arm64-`.
-   Replace the `...` with `TubeNow-Electron` or `TubeNow-Tauri`.
+2. Choose an installer whose name starts with the required shell and platform:
+   `TubeNow-Electron-windows-x64-`, `TubeNow-Tauri-windows-x64-`,
+   `TubeNow-Electron-macos-x64-`, `TubeNow-Tauri-macos-arm64-`, or the matching
+   Linux x64 label.
 3. Install the package and open TubeNow. Sign in through YouTube's own page if
    a signed-in session is needed.
 4. On a video watch page, use the optional download action when the media may
