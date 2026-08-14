@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B10" />
+      <stop offset="50%" stop-color="#0F1424" />
+      <stop offset="100%" stop-color="#181E36" />
+    </linearGradient>
+
+    <linearGradient id="sNeonRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF1A4B" />
+      <stop offset="100%" stop-color="#FF0033" />
+    </linearGradient>
+
+    <filter id="sDrop" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="24" stdDeviation="32" flood-color="#000000" flood-opacity="0.7" />
+    </filter>
+    
+    <filter id="sGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="40" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#sBg)" />
+  
+  <circle cx="1000" cy="320" r="320" fill="#FF0033" opacity="0.12" filter="url(#sGlow)" />
+  <circle cx="200" cy="150" r="250" fill="#38BDF8" opacity="0.08" filter="url(#sGlow)" />
+
+  <path d="M 0 160 L 1280 160 M 0 320 L 1280 320 M 0 480 L 1280 480" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+  <path d="M 320 0 L 320 640 M 640 0 L 640 640 M 960 0 L 960 640" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+
+  <g transform="translate(100, 140)" font-family="system-ui, -apple-system, sans-serif">
+    <rect width="280" height="38" rx="19" fill="#1E293B" stroke="#334155" stroke-width="1.5" />
+    <circle cx="22" cy="19" r="6" fill="#38BDF8" />
+    <text x="38" y="25" font-size="14" font-weight="700" fill="#38BDF8" letter-spacing="1.5">DISTRACTION-FREE FRONTEND</text>
+
+    <text x="0" y="125" font-size="76" font-weight="900" fill="#FFFFFF" letter-spacing="-1">TubeNow</text>
+    <text x="0" y="175" font-size="28" font-weight="600" fill="#94A3B8">Turns YouTube subscriptions into a text-first, chronological feed.</text>
+
+    <g transform="translate(0, 220)">
+      <rect x="0" y="0" width="160" height="42" rx="12" fill="#1E293B" />
+      <text x="80" y="26" font-size="15" font-weight="600" fill="#CBD5E1" text-anchor="middle">⚡ No Autoplay</text>
+
+      <rect x="176" y="0" width="160" height="42" rx="12" fill="#1E293B" />
+      <text x="256" y="26" font-size="15" font-weight="600" fill="#CBD5E1" text-anchor="middle">🛡️ No Tracking</text>
+
+      <rect x="352" y="0" width="180" height="42" rx="12" fill="#1E293B" />
+      <text x="442" y="26" font-size="15" font-weight="600" fill="#CBD5E1" text-anchor="middle">🎧 Batch yt-dlp</text>
+
+      <rect x="548" y="0" width="160" height="42" rx="12" fill="#1E293B" />
+      <text x="628" y="26" font-size="15" font-weight="600" fill="#CBD5E1" text-anchor="middle">⌨️ Keyboard First</text>
+    </g>
+  </g>
+
+  <!-- Right Side App Icon Card Showcase -->
+  <g transform="translate(820, 130)" filter="url(#sDrop)">
+    <rect width="360" height="360" rx="84" fill="#12141D" stroke="#FF0033" stroke-width="3" stroke-opacity="0.7" />
+
+    <!-- Trailing Speed Lines -->
+    <rect x="200" y="130" width="90" height="8" rx="4" fill="url(#sNeonRed)" />
+    <rect x="220" y="165" width="110" height="9" rx="4.5" fill="url(#sNeonRed)" />
+    <rect x="210" y="200" width="115" height="9" rx="4.5" fill="url(#sNeonRed)" />
+    <rect x="190" y="235" width="95" height="8" rx="4" fill="url(#sNeonRed)" />
+    <rect x="165" y="268" width="75" height="6" rx="3" fill="url(#sNeonRed)" opacity="0.8" />
+
+    <!-- 3D Hollow Play Triangle -->
+    <path d="M 112 108 L 252 188 C 260 193, 260 201, 252 206 L 112 286 C 104 291, 96 286, 96 276 L 96 118 C 96 108, 104 103, 112 108 Z"
+          fill="none" stroke="url(#sNeonRed)" stroke-width="8" stroke-linejoin="round" />
+    
+    <path d="M 97 114 L 135 137 L 135 249 L 97 272 Z" fill="#475569" />
+    <path d="M 97 114 L 250 195 C 250 195, 188 195, 188 195 L 135 137 Z" fill="#1E293B" />
+    <path d="M 97 272 L 135 249 L 188 195 L 250 195 Z" fill="#0F172A" />
+
+    <polygon points="135,137 188,195 135,249" fill="#0D111E" stroke="url(#sNeonRed)" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>
