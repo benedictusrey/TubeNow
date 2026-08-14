@@ -47,11 +47,12 @@
 | --- | --- |
 | [TubeNow v1.0.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.0.0) | `v1.0.0` |
 
-The release page contains separate Electron and Tauri installers. Every asset
-includes its shell, operating system, and architecture in the filename.
-Windows and Linux use separate x64 and ARM64 packages. macOS uses one
-universal package containing both Intel and Apple Silicon binaries. There is
-no single installer that covers Windows, macOS, and Linux together.
+The v1.0.0 release contains eight ZIP packages: Electron and Tauri builds for
+Windows x64, macOS universal, Linux x86_64, and Linux ARM64. Every package
+name identifies its shell, operating system, and architecture. Windows ARM64
+is not included in this release. The macOS universal package contains both
+Intel and Apple Silicon binaries; no package covers multiple operating
+systems.
 
 ## Overview
 
@@ -119,11 +120,12 @@ For a side-by-side summary, see [Choosing a TubeNow build](docs/PLATFORM_GUIDE.m
 2. Choose an installer whose name starts with the required shell, operating
    system, and architecture:
    - Windows on Intel or AMD: `...-windows-x64-`.
-   - Windows on ARM: `...-windows-arm64-`.
    - macOS on Intel or Apple Silicon: `...-macos-universal-`.
    - Linux x86_64: `...-linux-x64-`.
    - Linux ARM64: `...-linux-arm64-`.
    Replace the `...` with `TubeNow-Electron` or `TubeNow-Tauri`.
+   Windows ARM64 is not supported by the v1.0.0 public release. Do not treat
+   the Windows x64 package as an ARM64-native package.
 3. Install the package and open TubeNow. Sign in through YouTube's own page if
    a signed-in session is needed.
 4. On a video watch page, use the optional download action when the media may

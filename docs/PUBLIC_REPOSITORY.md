@@ -20,9 +20,17 @@ engineering work.
 - README, platform guidance, security guidance, and contribution instructions;
 - release notes, changelog, license, and high-level roadmap;
 - screenshots, branding, icons, and other product artwork;
-- platform-labelled installers and SHA-256 checksums in GitHub Releases;
+- eight platform-labelled ZIP packages and SHA-256 checksums in GitHub
+  Releases;
 - behavior-level descriptions of playback, Shields, tray controls, fullscreen,
   sign-in, and optional downloads.
+
+## v1.0.0 release scope
+
+The v1.0.0 public release contains Electron and Tauri packages for Windows x64,
+macOS universal, Linux x86_64, and Linux ARM64. It excludes Windows ARM64
+packages for both shells. Do not attach an ARM64 Windows artifact to this
+release or describe that target as supported in public documentation.
 
 Public artwork follows the same boundary: it may show user-facing states, but
 it should use qualified claims and must not contain fixed runtime metrics,

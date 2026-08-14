@@ -9,14 +9,20 @@ private implementation behind them. The format follows
 ### Added
 
 - The first public TubeNow release for focused YouTube playback.
-- Electron and Tauri installers for Windows x64 and ARM64, macOS universal,
-  and Linux x86_64 and ARM64.
+- Electron and Tauri release packages for Windows x64, macOS universal, and
+  Linux x86_64 and ARM64.
 - Persistent local sign-in, tray behavior, fullscreen controls, Shorts
   navigation, local Shields, protection status, and optional downloads.
 - A 1080p default playback target for quicker starts, while higher quality
   levels remain available when supported.
 - Separate platform and architecture labels in every release asset name.
 - A user consent flow for installing `yt-dlp` when a download requires it.
+
+### Packaging scope
+
+- Windows ARM64 packages for Electron and Tauri are not included in v1.0.0.
+- The public release contains eight shell-labelled ZIP packages plus
+  `checksums.txt`.
 
 ### Removed from the public product
 

@@ -22,25 +22,29 @@ runtime and installation footprint to differ between the two shells.
 
 ## Release packages
 
-| Shell | Platform | Architecture | Package types |
+| Shell | Platform | Architecture | Release package |
 | --- | --- | --- | --- |
-| Electron | Windows 10/11 | x64 | NSIS `.exe`, `.msi` |
-| Electron | Windows 10/11 on ARM | ARM64 | NSIS `.exe`, `.msi` |
-| Electron | macOS | Universal: Intel + Apple Silicon | `.dmg` |
-| Electron | Linux | x86_64 | `.AppImage`, `.deb`, `.rpm` |
-| Electron | Linux | ARM64 | `.AppImage`, `.deb`, `.rpm` |
-| Tauri | Windows 10/11 | x64 | NSIS `.exe`, `.msi` |
-| Tauri | Windows 10/11 on ARM | ARM64 | NSIS `.exe`, `.msi` |
-| Tauri | macOS | Universal: Intel + Apple Silicon | `.dmg` |
-| Tauri | Linux | x86_64 | `.AppImage`, `.deb`, `.rpm` |
-| Tauri | Linux | ARM64 | `.AppImage`, `.deb`, `.rpm` |
+| Electron | Windows 10/11 | x64 | `TubeNow-Electron-windows-x64.zip` |
+| Electron | macOS | Universal: Intel + Apple Silicon | `TubeNow-Electron-macos-universal.zip` |
+| Electron | Linux | x86_64 | `TubeNow-Electron-linux-x64.zip` |
+| Electron | Linux | ARM64 | `TubeNow-Electron-linux-arm64.zip` |
+| Tauri | Windows 10/11 | x64 | `TubeNow-Tauri-windows-x64.zip` |
+| Tauri | macOS | Universal: Intel + Apple Silicon | `TubeNow-Tauri-macos-universal.zip` |
+| Tauri | Linux | x86_64 | `TubeNow-Tauri-linux-x64.zip` |
+| Tauri | Linux | ARM64 | `TubeNow-Tauri-linux-arm64.zip` |
 
+The release page should contain these eight ZIP packages and `checksums.txt`.
 There is no single cross-platform installer. Windows and Linux packages are
 architecture-specific. The macOS package is universal across Intel and Apple
-Silicon. Release asset names start with labels such as
-`TubeNow-Electron-windows-arm64-`, `TubeNow-Tauri-macos-universal-`, or
-`TubeNow-Electron-linux-x64-`. Select the label that matches the intended
-shell, operating system, and architecture.
+Silicon. Extract the ZIP that matches the intended shell, operating system,
+and architecture before installing it.
+
+### Excluded from v1.0.0
+
+Windows ARM64 packages for both Electron and Tauri are not included in this
+release. The public release makes no Windows ARM64 support claim. Keep any
+Windows ARM64 build artifacts out of the public asset list until a later
+release has a tested native ARM64 package.
 
 ## `yt-dlp` consent
 

@@ -6,12 +6,11 @@ and platform dependencies. It does not select a different YouTube service.
 
 ## Package architecture
 
-The release page uses five target labels for each shell:
+The v1.0.0 release page uses four target labels for each shell:
 
 | Target label | Use it on |
 | --- | --- |
 | `windows-x64` | Windows on Intel or AMD processors |
-| `windows-arm64` | Windows on ARM devices |
 | `macos-universal` | Both Intel and Apple Silicon Macs |
 | `linux-x64` | Linux on x86_64 processors |
 | `linux-arm64` | Linux on ARM64 processors |
@@ -19,6 +18,13 @@ The release page uses five target labels for each shell:
 Windows and Linux packages are architecture-specific. The macOS package is
 universal across the two supported Mac architectures. There is no one
 installer that runs across all three operating systems.
+
+## Windows ARM64 availability
+
+The v1.0.0 public release does not include a native Windows ARM64 package for
+either Electron or Tauri. The Windows x64 packages do not replace an ARM64
+build. Wait for a release that explicitly lists `windows-arm64` before treating
+TubeNow as supported on Windows ARM64.
 
 ## Electron
 
@@ -88,7 +94,7 @@ does not remove the memory cost of the video itself.
 | Windows taskbar playback controls | Supported Windows builds | Supported Windows builds |
 | Bundled browser engine | Yes | No |
 | Depends on the current system webview | No | Yes, on relevant platforms |
-| v1.0.0 package families | Windows x64/ARM64, macOS universal, Linux x86_64/ARM64 | Windows x64/ARM64, macOS universal, Linux x86_64/ARM64 |
+| v1.0.0 package families | Windows x64, macOS universal, Linux x86_64/ARM64 | Windows x64, macOS universal, Linux x86_64/ARM64 |
 
 When the choice is unclear, choose Electron. Choose Tauri when a smaller shell
 is more valuable and the operating system's webview is current and reliable.
