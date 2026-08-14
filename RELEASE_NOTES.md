@@ -25,18 +25,22 @@ runtime and installation footprint to differ between the two shells.
 | Shell | Platform | Architecture | Package types |
 | --- | --- | --- | --- |
 | Electron | Windows 10/11 | x64 | NSIS `.exe`, `.msi` |
-| Electron | macOS | Intel x64 | `.dmg` |
-| Electron | macOS | Apple Silicon arm64 | `.dmg` |
-| Electron | Linux | x64 | `.AppImage`, `.deb`, `.rpm` |
+| Electron | Windows 10/11 on ARM | ARM64 | NSIS `.exe`, `.msi` |
+| Electron | macOS | Universal: Intel + Apple Silicon | `.dmg` |
+| Electron | Linux | x86_64 | `.AppImage`, `.deb`, `.rpm` |
+| Electron | Linux | ARM64 | `.AppImage`, `.deb`, `.rpm` |
 | Tauri | Windows 10/11 | x64 | NSIS `.exe`, `.msi` |
-| Tauri | macOS | Intel x64 | `.dmg` |
-| Tauri | macOS | Apple Silicon arm64 | `.dmg` |
-| Tauri | Linux | x64 | `.AppImage`, `.deb`, `.rpm` |
+| Tauri | Windows 10/11 on ARM | ARM64 | NSIS `.exe`, `.msi` |
+| Tauri | macOS | Universal: Intel + Apple Silicon | `.dmg` |
+| Tauri | Linux | x86_64 | `.AppImage`, `.deb`, `.rpm` |
+| Tauri | Linux | ARM64 | `.AppImage`, `.deb`, `.rpm` |
 
-There is no universal installer. The release asset name starts with a label
-such as `TubeNow-Electron-windows-x64-` or
-`TubeNow-Tauri-macos-arm64-`. Select the label that matches the intended shell,
-operating system, and architecture.
+There is no single cross-platform installer. Windows and Linux packages are
+architecture-specific. The macOS package is universal across Intel and Apple
+Silicon. Release asset names start with labels such as
+`TubeNow-Electron-windows-arm64-`, `TubeNow-Tauri-macos-universal-`, or
+`TubeNow-Electron-linux-x64-`. Select the label that matches the intended
+shell, operating system, and architecture.
 
 ## `yt-dlp` consent
 
