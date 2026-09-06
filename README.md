@@ -5,13 +5,13 @@
 <h1 align="center">TubeNow</h1>
 
 <p align="center">
-  <strong>A focused desktop home for YouTube</strong><br />
-  Official playback, local Shields, a calm window, and practical desktop controls.
+  <strong>A focused desktop home for YouTube with non-intrusive ad blocking</strong><br />
+  Stream YouTube cleanly without pre-rolls, mid-rolls, or intrusive banner distractions. Features local Shields, native dark mode live chat, a calm window, and practical desktop controls.
 </p>
 
 <p align="center">
   <a href="https://github.com/benedictusrey/TubeNow/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/benedictusrey/TubeNow?display_name=tag&sort=semver&label=release" /></a>
-  <a href="https://github.com/benedictusrey/TubeNow/releases/tag/v1.0.0"><img alt="Version v1.0.0" src="https://img.shields.io/github/v/tag/benedictusrey/TubeNow?sort=semver&label=version" /></a>
+  <a href="https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0"><img alt="Version v1.1.0" src="https://img.shields.io/github/v/tag/benedictusrey/TubeNow?sort=semver&label=version" /></a>
   <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-2ea44f" /></a>
 </p>
 
@@ -45,21 +45,27 @@
 
 | Release | Version |
 | --- | --- |
-| [TubeNow v1.0.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.0.0) | `v1.0.0` |
+| [TubeNow v1.1.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0) | `v1.1.0` |
 
-The v1.0.0 release contains eight ZIP packages: Electron and Tauri builds for
-Windows x64, macOS universal, Linux x86_64, and Linux ARM64. Every package
-name identifies its shell, operating system, and architecture. Windows ARM64
-is not included in this release. The macOS universal package contains both
-Intel and Apple Silicon binaries; no package covers multiple operating
-systems.
+The v1.1.0 release contains six primary native packages plus `checksums.txt` (7 files total):
+Electron and Tauri builds for Windows x64, macOS universal (Intel + Apple Silicon), and Linux x86_64.
+Every package name identifies its shell, operating system, and architecture. Extract the ZIP that matches
+the intended shell and operating system before installing it.
 
 ## Overview
 
-TubeNow keeps the official YouTube website in a dedicated desktop window while
-adding desktop-oriented controls for focused viewing, multitasking, and local
-privacy preferences. The YouTube player, account experience, watch pages,
-Shorts, and live streams remain familiar.
+TubeNow is an ad-free, high-performance desktop client for YouTube. It preserves the full, authentic
+YouTube experience (account login, subscriptions, playlists, live streams, watch history, and Shorts) while
+completely neutralizing intrusive video ads, sponsored cards, and banner noise at the native layer.
+
+### What Makes TubeNow Distinct?
+
+1. **Intrusive Ad-Free Experience**: Enjoy videos without annoying interruptions. Pre-rolls, mid-rolls, and sponsored banners are intercepted cleanly before they can render or break your immersion.
+2. **Crystal-Clear Dark Mode Live Chat**: Live stream comments and pinned messages are rendered with high contrast (pure white text for messages, readable author chips, and YouTube's native single card for creator-pinned messages with no double-border or vignette artifacts).
+3. **Optimized 1080p Default Playback**: Instant start times without unnecessary 4K bandwidth waste on standard screens (higher resolutions remain fully available on demand).
+4. **Seamless Fullscreen Multitasking**: Switch between windowed and fullscreen with no glitches, layout flash, or video distortion. Includes full shortcut support (`F`, `F11`, `Esc`, video double-click).
+5. **Native Desktop Controls**: Tray support, background audio playback options, and Windows taskbar media controls.
+6. **Dual-Engine Flexibility**: Available as both a lightweight **Tauri** build and a standalone **Electron** build.
 
 TubeNow is independent software. It is not affiliated with, sponsored by, or
 endorsed by YouTube or Google LLC. Use YouTube and any download feature

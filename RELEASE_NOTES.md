@@ -1,43 +1,30 @@
-# TubeNow v1.0.0
+# TubeNow v1.1.0
 
-TubeNow v1.0.0 provides a focused desktop window for the official YouTube
-website, with separate Electron and Tauri packages for common desktop targets.
-The release keeps user-facing behavior consistent while allowing the browser
-runtime and installation footprint to differ between the two shells.
+TubeNow v1.1.0 delivers an ad-free, high-performance desktop experience for the official YouTube
+website, available in both Electron and Tauri packages for Windows, macOS, and Linux.
 
-## Highlights
+## Highlights & Improvements in v1.1.0
 
-- Official YouTube playback, persistent sign-in, Shorts navigation, and live
-  stream support.
-- A 1080p default playback target for quicker starts, with higher quality
-  levels still available when supported by the video and device.
-- Local Shields with a user-visible protection summary.
-- Tray controls, background playback preferences, and supported Windows
-  taskbar playback controls.
-- Fullscreen from the YouTube player control, video double-click, `F`, and
-  `F11`; `Esc` exits fullscreen.
-- Optional video downloads through `yt-dlp` after explicit user consent.
-- Separate installer names that identify the shell, operating system, and
-  architecture.
+- **Seamless Ad-Free Viewing**: Blocks pre-roll, mid-roll, and sidebar video ads cleanly and silently at the network layer without interrupting video playback.
+- **Enhanced Fullscreen Live Chat**: Fixed chat text visibility on dark themes with bright white message text, distinct author colors, and accurate contrast across both windowed and fullscreen modes.
+- **YouTube Native Pinned Comments**: Perfectly restored YouTube's native single-card pinned comment geometry, dark readable typography, clean clickable links, and eliminated the double-border and white-to-black vignette gradient.
+- **Glitch-Free Fullscreen Transition**: Eliminated the momentary recommendation/filter-chip leak during the fullscreen transition in Electron, providing a smooth and instant viewing expansion.
+- **Default 1080p Resolution**: Quick video start times by targeting 1080p automatically, while retaining full manual access to 4K and 8K options.
+- **Full Desktop Integration**: Tray minimize, background audio playback options, and Windows taskbar thumbnail controls (previous / play-pause / next).
 
-## Release packages
+## Release packages (7 Files Total)
 
 | Shell | Platform | Architecture | Release package |
 | --- | --- | --- | --- |
-| Electron | Windows 10/11 | x64 | `TubeNow-Electron-windows-x64.zip` |
-| Electron | macOS | Universal: Intel + Apple Silicon | `TubeNow-Electron-macos-universal.zip` |
-| Electron | Linux | x86_64 | `TubeNow-Electron-linux-x64.zip` |
-| Electron | Linux | ARM64 | `TubeNow-Electron-linux-arm64.zip` |
 | Tauri | Windows 10/11 | x64 | `TubeNow-Tauri-windows-x64.zip` |
-| Tauri | macOS | Universal: Intel + Apple Silicon | `TubeNow-Tauri-macos-universal.zip` |
+| Tauri | macOS | Universal (Intel + Apple Silicon) | `TubeNow-Tauri-macos-universal.zip` |
 | Tauri | Linux | x86_64 | `TubeNow-Tauri-linux-x64.zip` |
-| Tauri | Linux | ARM64 | `TubeNow-Tauri-linux-arm64.zip` |
+| Electron | Windows 10/11 | x64 | `TubeNow-Electron-windows-x64.zip` |
+| Electron | macOS | Universal (Intel + Apple Silicon) | `TubeNow-Electron-macos-universal.zip` |
+| Electron | Linux | x86_64 | `TubeNow-Electron-linux-x64.zip` |
+| Verification | All | Checksums | `checksums.txt` |
 
-The release page should contain these eight ZIP packages and `checksums.txt`.
-There is no single cross-platform installer. Windows and Linux packages are
-architecture-specific. The macOS package is universal across Intel and Apple
-Silicon. Extract the ZIP that matches the intended shell, operating system,
-and architecture before installing it.
+Extract the ZIP matching your operating system and desired engine before running the installer. Verify package integrity against `checksums.txt`.
 
 ### Excluded from v1.0.0
 

@@ -4,6 +4,18 @@ This public changelog records user-visible changes without publishing the
 private implementation behind them. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.1.0] - 2026-09-06
+
+### Added
+- **Non-Intrusive Ad-Free Experience**: Enhanced network-level ad blocking to eliminate pre-rolls, mid-rolls, and sponsored ad units seamlessly.
+- **Crystal-Clear Dark Mode Live Chat**: High-contrast white message text and readable author colors across both windowed and fullscreen playback.
+- **YouTube Native Pinned Comment Cards**: Restored authentic YouTube single-card pinned comments with crisp dark text, readable blue links, and removed double-rectangle borders and white-to-black vignette gradients.
+- **Glitch-Free Fullscreen Transitions**: Eliminated secondary recommendation and filter-chip bar leaks during Electron fullscreen animations.
+
+### Changed
+- Streamlined release packaging to 7 primary files: 3 Tauri packages, 3 Electron packages, and 1 consolidated `checksums.txt`.
+- Optimized default quality targeting and fullscreen stability across both shells.
+
 ## [1.0.0] - 2026-08-14
 
 ### Added
