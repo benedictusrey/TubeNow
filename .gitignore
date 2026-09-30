@@ -1,0 +1,22 @@
+# Allow only the public documentation/artwork surface.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/RELEASE_NOTES.md
+!/CONTRIBUTING.md
+!/SECURITY.md
+!/LICENSE
+!/IDEA.md
+!/docs/
+/docs/*
+!/docs/PLATFORM_GUIDE.md
+!/docs/PUBLIC_REPOSITORY.md
+!/assets/
+/assets/*
+!/assets/banner/
+!/assets/branding/
+!/icons/
+**/.DS_Store
+**/Thumbs.db
