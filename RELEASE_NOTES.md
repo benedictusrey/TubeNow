@@ -1,19 +1,25 @@
 # TubeNow Tauri v1.1.1
 
-This release updates the Tauri build. Electron remains at v1.1.0; use the
+This is a Tauri-only playback and session-recovery update. Electron remains
+unchanged at v1.1.0; use the
 [v1.1.0 release](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0)
 for its existing installers.
 
 ## Changes from Tauri v1.1.0
 
-- Addresses the blank or black video playback condition investigated on Windows.
-- Adds a session repair action in Shields. Read the confirmation before using it:
-  repair opens the YouTube home page and may require another sign-in or restored
-  preferences.
-- Updates Windows Shields counters to show protection totals for the current
-  app session. macOS and Linux retain their platform-specific protection path.
-- Retains the 1080p default target, fullscreen controls, tray preferences, Shorts,
-  live streams and optional downloads.
+- Addresses the blank or black video playback condition investigated in the
+  Windows Tauri build.
+- Adds a playback repair action in Shields, with confirmation before clearing
+  selected YouTube cookies and reopening the home page.
+- Corrects desktop compatibility, playback-status handling and error feedback
+  for the repair action.
+- Updates Windows Shields counters to report blocked requests and trackers for
+  the current app session. macOS and Linux retain their established filtering
+  behavior.
+
+The existing 1080p default target, fullscreen controls, tray preferences, Shorts,
+live streams and optional downloads remain part of the app. Electron is not
+rebuilt or included in this release.
 
 YouTube behavior can vary by account, video and system webview. The Windows
 playback correction does not imply that macOS or Linux had the same defect.
@@ -36,11 +42,28 @@ Verify each ZIP against the checksum file from this release. Checksums cover
 these Tauri v1.1.1 packages; Electron v1.1.0 keeps its own release checksums.
 The packages do not include publisher signing or macOS notarization.
 
-## Downloads and local sessions
+## Updating from Tauri v1.1.0
 
-TubeNow requests permission to install `yt-dlp` when an optional download needs
-it. Declining leaves video downloads unavailable until `yt-dlp` becomes available.
-Viewing does not require it; some download formats require FFmpeg.
+1. Quit TubeNow, including its tray instance, before installing the update.
+2. Download the ZIP for your operating system and architecture, verify it
+   against `checksums.txt`, and extract it.
+3. Install using one package appropriate for your system. You do not need to
+   install both Windows EXE and MSI, or all three Linux alternatives.
+
+The update does not require manually deleting your application profile. Session
+repair is a separate action you choose; it is not an automatic installation step.
+Electron users can keep their existing v1.1.0 installation.
+
+## If playback needs repair
+
+Open Shields and use the playback repair or refresh-session button. Read the
+confirmation: proceeding clears selected YouTube cookies and opens the home
+page. You may need to sign in again or restore site preferences. Cancelling
+leaves the session unchanged. If repair fails or is unavailable, the panel shows
+feedback instead of silently leaving the action disabled.
+
+Session repair is a recovery option, not a guarantee that every playback issue
+will be resolved. Keep your operating system and system webview current.
 
 Keep profiles, cookies and account information private when reporting problems.
 TubeNow has no affiliation with YouTube or Google. Follow the relevant terms

@@ -7,21 +7,30 @@ changes; the implementation remains private.
 
 ### Fixed
 
-- Addressed a blank or black video condition investigated on Windows.
-- Preserved macOS/Linux protection behavior while updating the Windows playback path.
-- Corrected the session repair action's desktop compatibility and error feedback.
+- Addressed the blank or black video playback condition investigated in the
+  Windows Tauri build.
+- Kept the established macOS and Linux filtering behavior while updating the
+  Windows playback path.
+- Corrected session repair compatibility across desktop platforms, including
+  playback-status handling and feedback when repair fails or is unavailable.
 
 ### Added
 
-- Session repair in Shields, with confirmation before clearing selected YouTube
-  session data. Sign-in or site preferences may need restoring afterward.
-- Current-session protection counters for the Windows Tauri build.
+- A playback repair action in Shields. After confirmation, it clears selected
+  YouTube cookies and opens the home page. Sign-in or site preferences may need
+  restoring afterward; cancelling the confirmation leaves the session unchanged.
+- Windows Shields counters that report blocked requests and trackers for the
+  current app session.
 
 ### Release scope
 
 - Tauri packages for Windows x64, macOS Intel/Apple Silicon universal, and Linux x64.
 - Three installer ZIPs and one SHA-256 checksum file.
 - Electron stays at v1.1.0 without a rebuild in this update.
+
+The playback fix targets the Windows issue; it does not imply that macOS or
+Linux had the same defect. See the [v1.1.1 release notes](RELEASE_NOTES.md) for
+installation and session-repair guidance.
 
 ## v1.1.0
 

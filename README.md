@@ -19,17 +19,20 @@ subscriptions, Shorts, and live streams, with fewer interruptions from intrusive
 | Tauri | **v1.1.1** | [Tauri downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.1) |
 | Electron | **v1.1.0** | [Electron downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0) |
 
-v1.1.1 updates Tauri. Electron keeps its existing v1.1.0 installers and behavior.
-See the [changelog](CHANGELOG.md) for the changes in each release.
+Tauri v1.1.1 focuses on playback recovery, including a Windows blank-video fix
+and a session repair action in Shields. Electron keeps its existing v1.1.0
+installers and behavior. See the [changelog](CHANGELOG.md) for version history
+and the [Tauri release notes](RELEASE_NOTES.md) for this update and installation.
 
 | Your system | Tauri v1.1.1 package | Installer inside |
 | --- | --- | --- |
-| Windows 10/11, Intel or AMD x64 | `TubeNow-Tauri-1.1.1-windows-x64.zip` | Setup EXE and MSI; choose one |
-| macOS, Intel or Apple Silicon | `TubeNow-Tauri-1.1.1-macos-universal.zip` | DMG with both processor architectures |
-| Linux, Intel or AMD x86_64 | `TubeNow-Tauri-1.1.1-linux-x64.zip` | AppImage, DEB and RPM; choose one |
+| Windows 10/11, Intel or AMD x64 | [TubeNow-Tauri-1.1.1-windows-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/TubeNow-Tauri-1.1.1-windows-x64.zip) | Setup EXE and MSI; choose one |
+| macOS, Intel or Apple Silicon | [TubeNow-Tauri-1.1.1-macos-universal.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/TubeNow-Tauri-1.1.1-macos-universal.zip) | DMG with both processor architectures |
+| Linux, Intel or AMD x86_64 | [TubeNow-Tauri-1.1.1-linux-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/TubeNow-Tauri-1.1.1-linux-x64.zip) | AppImage, DEB and RPM; choose one |
 
-Download the matching ZIP and `checksums.txt` from the same release, verify the
-ZIP, and extract it before installing. Use the Windows setup EXE for a normal
+Download the matching ZIP and [checksums.txt](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/checksums.txt)
+from the same release, verify the ZIP, and extract it before installing.
+Use the Windows setup EXE for a normal
 installation or the MSI for installer management. On Linux, choose DEB for
 Debian/Ubuntu, RPM for an appropriate RPM-based distribution, or AppImage when
 you prefer a standalone package.
