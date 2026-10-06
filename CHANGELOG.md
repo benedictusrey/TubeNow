@@ -3,6 +3,39 @@
 Electron and Tauri have separate build versions. Entries describe user-visible
 changes; the implementation remains private.
 
+## [v1.1.2](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) — Electron and Tauri · 2026-10-06
+
+### What's new
+
+- Improved Windows Tauri playback compatibility and protection reporting.
+- Added persistent monthly protection counters to both builds, with independent
+  local totals and calendar-month resets. Existing history is not backfilled.
+- Monthly resets are independent of the scheduled filter-list updates.
+- Distinguished the Electron and Tauri editions for side-by-side installation,
+  with separate profiles and counters.
+- Improved Windows Electron connectivity.
+
+### Downloads
+
+- Both builds: Windows x64, macOS Intel/Apple Silicon universal and Linux x64;
+  six installer ZIPs and one SHA-256 checksum file.
+- Windows packages contain setup EXE/MSI, macOS packages contain a universal DMG,
+  and Linux packages contain AppImage/DEB/RPM. Choose one installer for your system.
+
+If Tauri still has playback or webview bugs, use
+[Electron v1.1.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0)
+and [report the Tauri issue](https://github.com/benedictusrey/TubeNow/issues/new).
+Include the app version, operating system, architecture and reproduction steps,
+without cookies or account data. See [v1.1.2 release notes](RELEASE_NOTES.md).
+
+### Compatibility
+
+Filtering coverage and playback can change with YouTube updates. Counter labels
+reflect each platform's filtering source, not an identical count of video ads.
+Native builds and installer packages were checked for every release target.
+Playback was checked on Windows; installed macOS/Linux playback and legacy
+upgrade scenarios have not been independently tested for this release.
+
 ## Tauri v1.1.1
 
 ### Fixed
@@ -29,7 +62,7 @@ changes; the implementation remains private.
 - Electron stays at v1.1.0 without a rebuild in this update.
 
 The playback fix targets the Windows issue; it does not imply that macOS or
-Linux had the same defect. See the [v1.1.1 release notes](RELEASE_NOTES.md) for
+Linux had the same defect. See the [v1.1.1 release](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.1) for
 installation and session-repair guidance.
 
 ## v1.1.0

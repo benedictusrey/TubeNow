@@ -7,8 +7,8 @@ fullscreen controls, and background playback. Keep the familiar YouTube player,
 subscriptions, Shorts, and live streams, with fewer interruptions from intrusive ads.
 
 [![Release](https://img.shields.io/github/v/release/benedictusrey/TubeNow?label=release)](https://github.com/benedictusrey/TubeNow/releases)
-[![Tauri version](https://img.shields.io/badge/Tauri-v1.1.1-24c8db)](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.1)
-[![Electron version](https://img.shields.io/badge/Electron-v1.1.0-47848f)](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0)
+[![Tauri version](https://img.shields.io/badge/Tauri-v1.1.2-24c8db)](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2)
+[![Electron version](https://img.shields.io/badge/Electron-v1.1.2-47848f)](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2)
 
 ![TubeNow desktop viewing](assets/banner/tubenow_hero_banner_hd_1786308019150.jpg)
 
@@ -16,21 +16,34 @@ subscriptions, Shorts, and live streams, with fewer interruptions from intrusive
 
 | Build | Latest version | Release |
 | --- | --- | --- |
-| Tauri | **v1.1.1** | [Tauri downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.1) |
-| Electron | **v1.1.0** | [Electron downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0) |
+| Tauri | **v1.1.2** | [Tauri downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) |
+| Electron | **v1.1.2** | [Electron downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) |
 
-Tauri v1.1.1 focuses on playback recovery, including a Windows blank-video fix
-and a session repair action in Shields. Electron keeps its existing v1.1.0
-installers and behavior. See the [changelog](CHANGELOG.md) for version history
-and the [Tauri release notes](RELEASE_NOTES.md) for this update and installation.
+Both builds provide local monthly protection totals. Counts persist across
+restarts and reset with the calendar month in your device's local time; each
+profile counts independently. Filter updates do not reset them.
 
-| Your system | Tauri v1.1.1 package | Installer inside |
+Both editions have distinct app names, **TubeNow (Tauri)** and **TubeNow (Electron)**,
+so you can keep both installed. Each edition maintains its own sign-in, settings,
+and protection totals; counts are not combined between them.
+
+If Tauri has playback trouble, try Electron and
+[report the issue](https://github.com/benedictusrey/TubeNow/issues/new).
+See the [changelog](CHANGELOG.md) for version history
+and the [release notes](RELEASE_NOTES.md) for this update and installation.
+
+| Your system | Tauri v1.1.2 package | Installer inside |
 | --- | --- | --- |
-| Windows 10/11, Intel or AMD x64 | [TubeNow-Tauri-1.1.1-windows-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/TubeNow-Tauri-1.1.1-windows-x64.zip) | Setup EXE and MSI; choose one |
-| macOS, Intel or Apple Silicon | [TubeNow-Tauri-1.1.1-macos-universal.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/TubeNow-Tauri-1.1.1-macos-universal.zip) | DMG with both processor architectures |
-| Linux, Intel or AMD x86_64 | [TubeNow-Tauri-1.1.1-linux-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/TubeNow-Tauri-1.1.1-linux-x64.zip) | AppImage, DEB and RPM; choose one |
+| Windows 10/11, Intel or AMD x64 | [TubeNow-Tauri-1.1.2-windows-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Tauri-1.1.2-windows-x64.zip) | Setup EXE and MSI; choose one |
+| macOS, Intel or Apple Silicon | [TubeNow-Tauri-1.1.2-macos-universal.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Tauri-1.1.2-macos-universal.zip) | DMG with both processor architectures |
+| Linux, Intel or AMD x86_64 | [TubeNow-Tauri-1.1.2-linux-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Tauri-1.1.2-linux-x64.zip) | AppImage, DEB and RPM; choose one |
 
-Download the matching ZIP and [checksums.txt](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.1/checksums.txt)
+Electron packages use the same platform choices:
+[Windows x64](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Electron-1.1.2-windows-x64.zip),
+[macOS universal](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Electron-1.1.2-macos-universal.zip),
+and [Linux x64](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Electron-1.1.2-linux-x64.zip).
+
+Download the matching ZIP and [checksums.txt](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/checksums.txt)
 from the same release, verify the ZIP, and extract it before installing.
 Use the Windows setup EXE for a normal
 installation or the MSI for installer management. On Linux, choose DEB for
@@ -54,9 +67,9 @@ session affect memory use in either build.
 
 | Preference or environment | Start with |
 | --- | --- |
-| Smaller installer and a current system webview | Tauri v1.1.1 |
-| Consistent bundled browser engine | Electron v1.1.0 |
-| Restricted system webview updates | Electron v1.1.0 |
+| Smaller installer and a current system webview | Tauri v1.1.2 |
+| Consistent bundled browser engine | Electron v1.1.2 |
+| Restricted system webview updates | Electron v1.1.2 |
 | Limited RAM | Try Tauri at 1080p; compare on your own device |
 
 These are selection guidelines, not measured minimum specifications. See the
@@ -77,7 +90,7 @@ These are selection guidelines, not measured minimum specifications. See the
 - Open unrelated links in your default browser and request optional downloads
   for content you have permission to save.
 
-Tauri v1.1.1 includes a session repair action in Shields for playback trouble.
+Tauri retains the session repair action introduced in v1.1.1 for playback trouble.
 Read its confirmation before proceeding: repair clears selected YouTube session
 data, opens the home page, and may require another sign-in or preference changes.
 

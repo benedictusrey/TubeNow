@@ -2,8 +2,8 @@
 
 | Build | Current version | Browser runtime |
 | --- | --- | --- |
-| Tauri | v1.1.1 | System webview |
-| Electron | v1.1.0 | Bundled Chromium |
+| Tauri | v1.1.2 | System webview |
+| Electron | v1.1.2 | Bundled Chromium |
 
 Choose Tauri for a smaller installation with a current system webview. Choose
 Electron for its bundled engine when system webview maintenance is uncertain.
@@ -28,7 +28,7 @@ Windows and Linux ARM64 packages are outside this release's scope. The word
 
 ## Installation
 
-1. Download Tauri from v1.1.1, or Electron from v1.1.0, on GitHub Releases.
+1. Download your preferred build from v1.1.2 on GitHub Releases.
 2. Match the platform and architecture in the filename.
 3. Verify the ZIP against that release's checksum file, then extract it.
 4. Choose one installer: Windows setup EXE or MSI; macOS DMG; Linux AppImage,
@@ -42,11 +42,17 @@ Windows taskbar playback controls are specific to Windows.
 
 ## Playback trouble
 
-Keep your webview and operating system current. In Tauri v1.1.1, Shields offers
+Keep your webview and operating system current. Since Tauri v1.1.1, Shields offers
 a session repair action. It clears selected YouTube session data and opens the
 home page after confirmation. You may need to sign in again or restore preferences.
 The Windows playback fix is platform-specific; macOS/Linux keep their existing
 protection behavior.
+
+If Tauri still has playback or webview bugs, try
+[Electron v1.1.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0)
+and [report the Tauri issue](https://github.com/benedictusrey/TubeNow/issues/new).
+Include your operating system, architecture, Tauri version, webview version,
+public video link and reproduction steps. Do not attach cookies or account data.
 
 ## Optional downloads
 
