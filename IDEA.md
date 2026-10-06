@@ -1,7 +1,8 @@
 # TubeNow roadmap
 
-Tauri's current build is v1.1.1; Electron remains at v1.1.0. The ideas below
-describe possible future work, not features included in those releases.
+This page collects possible improvements to the viewing experience. Both current
+editions are v1.1.2. These ideas are under consideration, with no committed release
+date. See the [changelog](CHANGELOG.md) for features that have shipped.
 
 - Optional chronological browsing for subscriptions.
 - Chapter, transcript and keyboard navigation improvements.

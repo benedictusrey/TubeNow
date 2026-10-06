@@ -1,5 +1,9 @@
 # Choose and install a TubeNow build
 
+Use this guide to compare editions, check system requirements and install the
+package for your computer. Both editions are available in
+[v1.1.2](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2).
+
 | Build | Current version | Browser runtime |
 | --- | --- | --- |
 | Tauri | v1.1.2 | System webview |
@@ -28,7 +32,7 @@ Windows and Linux ARM64 packages are outside this release's scope. The word
 
 ## Installation
 
-1. Download your preferred build from v1.1.2 on GitHub Releases.
+1. Download your preferred build from [v1.1.2 on GitHub Releases](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2).
 2. Match the platform and architecture in the filename.
 3. Verify the ZIP against that release's checksum file, then extract it.
 4. Choose one installer: Windows setup EXE or MSI; macOS DMG; Linux AppImage,

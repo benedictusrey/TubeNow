@@ -1,17 +1,28 @@
 # Security and privacy
 
-Report issues against Tauri v1.1.1 or Electron v1.1.0 and include your operating
-system, architecture and system webview version where relevant.
+Use this guide to verify downloads, protect your account information and report
+security concerns. Both current editions are v1.1.2. Include the affected edition,
+version, operating system and architecture in a report, plus the system webview
+version for Tauri when relevant.
+
+## Protect your account information
 
 Keep your application profile, cookies, credentials, downloaded media and
 account screenshots private. Remove personal paths and account details from
 diagnostic attachments. YouTube and protection/download services receive the
 requests needed for the features you use.
 
-For security-sensitive reports, use the private contact channel on the
-[maintainer's profile](https://github.com/benedictusrey), rather than posting
-exploit or account data in public issues. Include the affected shell/version,
-reproduction steps and observed impact.
+## Report a security concern
+
+If GitHub offers **Report a vulnerability** on the repository's
+[Security page](https://github.com/benedictusrey/TubeNow/security), use that private
+reporting option. If it is unavailable, contact the
+[maintainer](https://github.com/benedictusrey) to arrange a private channel before
+sending sensitive details. A public issue may request a private channel, but must
+omit exploit details, credentials and account data. Include reproduction steps
+and the observed impact in the private report.
+
+## Verify downloads
 
 Download packages from the official GitHub Releases page and verify the
 matching SHA-256 checksum. Current packages do not include publisher signing

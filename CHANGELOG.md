@@ -1,7 +1,8 @@
 # Changelog
 
-Electron and Tauri have separate build versions. Entries describe user-visible
-changes; the implementation remains private.
+This page records user-visible changes by release. Electron and Tauri can have
+different version numbers; both editions are v1.1.2 in the latest release.
+Use the [release notes](RELEASE_NOTES.md) for current downloads and compatibility.
 
 ## [v1.1.2](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) — Electron and Tauri · 2026-10-06
 

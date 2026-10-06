@@ -32,6 +32,19 @@ If Tauri has playback trouble, try Electron and
 See the [changelog](CHANGELOG.md) for version history
 and the [release notes](RELEASE_NOTES.md) for this update and installation.
 
+## Documentation
+
+- [Platform guide](docs/PLATFORM_GUIDE.md): choose a build, check dependencies,
+  install it and troubleshoot playback.
+- [Release notes](RELEASE_NOTES.md) and [changelog](CHANGELOG.md): this release's
+  changes, package choices and earlier versions.
+- [Contributing](CONTRIBUTING.md): report a bug, suggest a feature or improve a page.
+- [Security and privacy](SECURITY.md): verify downloads and handle sensitive reports.
+- [Roadmap](IDEA.md): ideas under consideration, without release commitments.
+- [Repository guide](docs/PUBLIC_REPOSITORY.md): what you can find in this repository.
+
+## Installation packages
+
 | Your system | Tauri v1.1.2 package | Installer inside |
 | --- | --- | --- |
 | Windows 10/11, Intel or AMD x64 | [TubeNow-Tauri-1.1.2-windows-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Tauri-1.1.2-windows-x64.zip) | Setup EXE and MSI; choose one |
