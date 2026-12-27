@@ -1,8 +1,18 @@
 # Changelog
 
 This page records user-visible changes by release. Electron and Tauri can have
-different version numbers; both editions are v1.1.2 in the latest release.
+different version numbers; both editions are v1.5.0 in the latest release.
 Use the [release notes](RELEASE_NOTES.md) for current downloads and compatibility.
+
+## [v1.5.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.5.0) — Electron and Tauri · 2026-12-27
+
+### What's new
+
+- Dedicated 32px borderless top bar enabled by default with flat window controls, instant Downloader and Settings buttons, smooth Custom Feed scrolling, and pixel-aligned Watch/Home navigation drawers.
+- Built-in pure-Rust HTTP/2 Studio Downloader (Tauri) supporting all video resolutions up to 4K60 HDR, M4A/Opus/MP3 audio extraction, live speed/ETA/bytes telemetry + throughput sparkline, and default-on embedded softcoded subtitles (`mov_text`).
+- Unified Broadcast / Mastering Studio UI across Downloader, 2-pane Settings (`Ctrl+,`), and dual-theme About card with 4 surface themes (Match YouTube, Light Studio, Deep Graphite, Pure AMOLED).
+- New TubeNow v1.5.0 hardware-grade icon set and release banners.
+- Reliability hardening: fixed Win32 audio-session handle leak, exact-length range safety, single-job concurrency guard with clean cancellation on close/quit, non-destructive filenames, strict OAuth host allowlists, and live Settings-to-Tray sync.
 
 ## [v1.1.2](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) — Electron and Tauri · 2026-10-06
 

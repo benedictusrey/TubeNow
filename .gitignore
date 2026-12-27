@@ -16,6 +16,7 @@
 !/assets/
 /assets/*
 !/assets/banner/
+!/assets/banners/
 !/assets/branding/
 !/icons/
 **/.DS_Store

@@ -1,161 +1,106 @@
 <p align="center"><img src="icons/icon.png" alt="TubeNow" width="112" /></p>
 
-# TubeNow
+<h1 align="center">TubeNow</h1>
 
-Watch YouTube in a dedicated desktop window with local ad and tracker filtering,
-fullscreen controls, and background playback. Keep the familiar YouTube player,
-subscriptions, Shorts, and live streams, with fewer interruptions from intrusive ads.
+<p align="center">
+  A quiet, borderless desktop home for YouTube with a built-in HTTP/2 Studio Downloader,<br/>
+  embedded softcoded subtitles, dual-engine local ad &amp; tracker Shields, and background playback.
+</p>
 
-[![Release](https://img.shields.io/github/v/release/benedictusrey/TubeNow?label=release)](https://github.com/benedictusrey/TubeNow/releases)
-[![Tauri version](https://img.shields.io/badge/Tauri-v1.1.2-24c8db)](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2)
-[![Electron version](https://img.shields.io/badge/Electron-v1.1.2-47848f)](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2)
+<p align="center">
+  <a href="https://github.com/benedictusrey/TubeNow/releases"><img src="https://img.shields.io/github/v/release/benedictusrey/TubeNow?label=release&color=c81438" alt="Release" /></a>
+  <a href="https://github.com/benedictusrey/TubeNow/releases/tag/v1.5.0"><img src="https://img.shields.io/badge/Tauri-v1.5.0-24c8db" alt="Tauri v1.5.0" /></a>
+  <a href="https://github.com/benedictusrey/TubeNow/releases/tag/v1.5.0"><img src="https://img.shields.io/badge/Electron-v1.5.0-47848f" alt="Electron v1.5.0" /></a>
+</p>
 
-![TubeNow desktop viewing](assets/banner/tubenow_hero_banner_hd_1786308019150.jpg)
+![TubeNow v1.5.0 — Flagship Desktop Client](assets/banners/01-hero-banner.png)
+
+## Highlights in v1.5.0
+
+![TubeNow v1.5.0 Highlights](assets/banners/02-highlights-banner.png)
+
+- **Dedicated 32px Borderless Titlebar:** Borderless window enabled by default with flat native window controls, instant Downloader and Settings access, smooth Custom Feed scrolling, and zero layout jitter.
+- **Built-In HTTP/2 Studio Downloader:** Inspect every available video resolution (up to 4K60 HDR) and audio bitrate (M4A, Opus, MP3) directly in-app with live speed, ETA, transferred bytes, throughput sparkline, and **default-on embedded softcoded subtitles (`mov_text`)** — no external `yt-dlp` required on Tauri.
+- **Broadcast / Mastering Studio UI & 4 Surface Themes:** Unified Darkroom and Daylight Studio design across the main window, 2-pane Settings workbench (`Ctrl+,`), Studio Downloader, and dual-theme About card — choose **Match YouTube**, **Light Studio**, **Deep Graphite**, or **Pure AMOLED**.
+- **TubeNow Shield:** Local uBlock Origin + Brave adblock-rust filtering with persistent monthly protection totals that survive restarts and reset cleanly on the calendar month.
 
 ## Download
 
 | Build | Latest version | Release |
 | --- | --- | --- |
-| Tauri | **v1.1.2** | [Tauri downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) |
-| Electron | **v1.1.2** | [Electron downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) |
+| Tauri | **v1.5.0** | [Tauri downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.5.0) |
+| Electron | **v1.5.0** | [Electron downloads](https://github.com/benedictusrey/TubeNow/releases/tag/v1.5.0) |
 
-Both builds provide local monthly protection totals. Counts persist across
-restarts and reset with the calendar month in your device's local time; each
-profile counts independently. Filter updates do not reset them.
+Both editions have distinct app names — **TubeNow (Tauri)** and **TubeNow (Electron)** — so you can keep both installed side by side with independent sign-in, settings, and monthly protection totals.
 
-Both editions have distinct app names, **TubeNow (Tauri)** and **TubeNow (Electron)**,
-so you can keep both installed. Each edition maintains its own sign-in, settings,
-and protection totals; counts are not combined between them.
-
-If Tauri has playback trouble, try Electron and
-[report the issue](https://github.com/benedictusrey/TubeNow/issues/new).
-See the [changelog](CHANGELOG.md) for version history
-and the [release notes](RELEASE_NOTES.md) for this update and installation.
-
-## Documentation
-
-- [Platform guide](docs/PLATFORM_GUIDE.md): choose a build, check dependencies,
-  install it and troubleshoot playback.
-- [Release notes](RELEASE_NOTES.md) and [changelog](CHANGELOG.md): this release's
-  changes, package choices and earlier versions.
-- [Contributing](CONTRIBUTING.md): report a bug, suggest a feature or improve a page.
-- [Security and privacy](SECURITY.md): verify downloads and handle sensitive reports.
-- [Roadmap](IDEA.md): ideas under consideration, without release commitments.
-- [Repository guide](docs/PUBLIC_REPOSITORY.md): what you can find in this repository.
+If Tauri has playback trouble, try Electron and [report the issue](https://github.com/benedictusrey/TubeNow/issues/new). See the [changelog](CHANGELOG.md) for version history and [release notes](RELEASE_NOTES.md) for full details.
 
 ## Installation packages
 
-| Your system | Tauri v1.1.2 package | Installer inside |
+| Your system | Tauri v1.5.0 package | Installer inside |
 | --- | --- | --- |
-| Windows 10/11, Intel or AMD x64 | [TubeNow-Tauri-1.1.2-windows-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Tauri-1.1.2-windows-x64.zip) | Setup EXE and MSI; choose one |
-| macOS, Intel or Apple Silicon | [TubeNow-Tauri-1.1.2-macos-universal.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Tauri-1.1.2-macos-universal.zip) | DMG with both processor architectures |
-| Linux, Intel or AMD x86_64 | [TubeNow-Tauri-1.1.2-linux-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Tauri-1.1.2-linux-x64.zip) | AppImage, DEB and RPM; choose one |
+| Windows 10/11 (x64) | [TubeNow-Tauri-1.5.0-windows-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.5.0/TubeNow-Tauri-1.5.0-windows-x64.zip) | Setup EXE and MSI; choose one |
+| macOS (Intel + Apple Silicon) | [TubeNow-Tauri-1.5.0-macos-universal.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.5.0/TubeNow-Tauri-1.5.0-macos-universal.zip) | Universal DMG |
+| Linux (x86_64) | [TubeNow-Tauri-1.5.0-linux-x64.zip](https://github.com/benedictusrey/TubeNow/releases/download/v1.5.0/TubeNow-Tauri-1.5.0-linux-x64.zip) | AppImage, DEB and RPM; choose one |
 
-Electron packages use the same platform choices:
-[Windows x64](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Electron-1.1.2-windows-x64.zip),
-[macOS universal](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Electron-1.1.2-macos-universal.zip),
-and [Linux x64](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/TubeNow-Electron-1.1.2-linux-x64.zip).
+Electron packages use the same platform targets:
+[Windows x64](https://github.com/benedictusrey/TubeNow/releases/download/v1.5.0/TubeNow-Electron-1.5.0-windows-x64.zip),
+[macOS universal](https://github.com/benedictusrey/TubeNow/releases/download/v1.5.0/TubeNow-Electron-1.5.0-macos-universal.zip),
+and [Linux x64](https://github.com/benedictusrey/TubeNow/releases/download/v1.5.0/TubeNow-Electron-1.5.0-linux-x64.zip).
 
-Download the matching ZIP and [checksums.txt](https://github.com/benedictusrey/TubeNow/releases/download/v1.1.2/checksums.txt)
-from the same release, verify the ZIP, and extract it before installing.
-Use the Windows setup EXE for a normal
-installation or the MSI for installer management. On Linux, choose DEB for
-Debian/Ubuntu, RPM for an appropriate RPM-based distribution, or AppImage when
-you prefer a standalone package.
+Download the matching ZIP and [checksums.txt](https://github.com/benedictusrey/TubeNow/releases/download/v1.5.0/checksums.txt) from the same release, verify the SHA-256 hash, and extract before installing. Windows and Linux packages target x64 (ARM64 installers are not included).
 
-The macOS app is universal across Intel and Apple Silicon. Windows and Linux
-packages target x64; this release does not include native Windows ARM64 or Linux
-ARM64 installers. No single installer runs across different operating systems.
+## Everyday Features
+
+![TubeNow v1.5.0 Everyday Features](assets/banners/03-features-banner.png)
+
+- **Borderless Precision:** Clean 32px TubeNow bar above YouTube with drag-to-move, double-click maximize, and quick masthead navigation (`Back`, `Refresh`, `Shields`).
+- **4 Surface Themes:** Live miniature preview swatches in Settings (`Ctrl+,`) synchronize the top bar, Settings workbench, About card, and Studio Downloader.
+- **Background Audio & Tray Controls:** Keep audio playing when minimized or hidden to the system tray, toggle app-level mute, and control playback from Windows taskbar hover buttons.
+- **Native Fullscreen & Playback:** Enter fullscreen via the player button, double-click, `F`, or `F11` (`Esc` exits); starts with a 1080p default playback target and includes session repair on Tauri.
+
+## Intrinsic Engines: Studio Downloader & TubeNow Shield
+
+![TubeNow Studio Downloader and Shield](assets/banners/04-intrinsic-features-banner.png)
+
+### Built-In HTTP/2 Studio Downloader (Tauri)
+- **All Resolutions & Audio Bitrates:** Inspects every available video tier (up to 4K60 HDR) and audio stream (M4A, Opus, MP3) directly in-app over a persistent HTTP/2 connection pool.
+- **Softcoded Embedded Subtitles (Default ON):** Automatically embeds toggleable `mov_text` subtitle tracks inside `.mp4` files (`Auto (Soft)`, single language, `All`, or `Off`) so viewers can enable, disable, or switch languages in any media player.
+- **Live Mastering Telemetry:** Real-time 4-stage pipeline (`Session → Transfer → Merge → Saved`), EMA speed, ETA, transferred bytes, elapsed time, and throughput sparkline. Saves to `Downloads/TubeNow` with safe non-destructive filename disambiguation.
+
+### TubeNow Shield
+- **Dual-Layer Local Protection:** Combines uBlock Origin and Brave `adblock-rust` locally on your machine with zero cloud proxies or external accounts.
+- **Monthly Protection Ledger:** Tracks local monthly blocked requests and trackers per edition, surviving restarts and resetting cleanly on the calendar month.
 
 ## Choose a build
 
-Choose **Tauri** for a smaller download and a desktop shell that uses your
-system's webview. Keep Microsoft Edge WebView2 current on Windows. macOS uses
-the system WebKit runtime; Linux uses WebKitGTK and related system libraries.
-
-Choose **Electron** for its bundled Chromium browser engine, particularly when
-your system webview is outdated or restricted. Its download and baseline memory
-footprint are larger. Video resolution, GPU decoding and the rest of your desktop
-session affect memory use in either build.
-
 | Preference or environment | Start with |
 | --- | --- |
-| Smaller installer and a current system webview | Tauri v1.1.2 |
-| Consistent bundled browser engine | Electron v1.1.2 |
-| Restricted system webview updates | Electron v1.1.2 |
-| Limited RAM | Try Tauri at 1080p; compare on your own device |
+| Smaller installer, built-in Studio Downloader, current system webview | **Tauri v1.5.0** |
+| Consistent bundled Chromium engine or restricted system webview | **Electron v1.5.0** |
+| Limited RAM | Try **Tauri** at 1080p and compare on your device |
 
-These are selection guidelines, not measured minimum specifications. See the
-[platform guide](docs/PLATFORM_GUIDE.md) for dependencies and platform differences.
+See the [platform guide](docs/PLATFORM_GUIDE.md) for system dependencies and troubleshooting.
 
-## Everyday controls
+## Documentation
 
-- Watch videos, live streams and Shorts through the official YouTube website.
-- Start with a 1080p playback target for quicker viewing. Select a higher quality
-  in YouTube when the video, network and device support it.
-- Check local Shields and control protection from the app.
-- Enter fullscreen with the player button, video double-click, `F` or `F11`;
-  press `Esc` to exit.
-- Use tray controls to show or hide the window, mute audio or allow background
-  playback. Supported Windows builds also offer taskbar playback controls.
-- Keep sign-in in the local application profile. YouTube controls session expiry
-  and may request another sign-in.
-- Open unrelated links in your default browser and request optional downloads
-  for content you have permission to save.
-
-Tauri retains the session repair action introduced in v1.1.1 for playback trouble.
-Read its confirmation before proceeding: repair clears selected YouTube session
-data, opens the home page, and may require another sign-in or preference changes.
-
-## Optional downloads
-
-The first download request checks for `yt-dlp`. If it is missing, TubeNow asks
-before installing it. Declining the prompt leaves the active video's download
-unavailable until you install `yt-dlp` or accept a later setup prompt. A manual
-installation works when TubeNow can find it.
-
-This prompt appears in the app when you request a download. The desktop
-installer does not require `yt-dlp` for viewing. Some formats also need FFmpeg.
-TubeNow places downloaded media in a `TubeNow` folder inside Downloads.
-
-## Product views
-
-![Playback with a 1080p default target](assets/banner/tubenow_player_experience_1786307759406.jpg)
-
-![Illustrative local Shields view](assets/banner/tubenow_shields_showcase_1786307746288.jpg)
-
-The artwork illustrates the product. Layout and protection counts vary by build,
-platform and session. 1080p is a default target, not a guarantee for every video.
+- [Platform guide](docs/PLATFORM_GUIDE.md): choose a build, check dependencies, install, and troubleshoot playback.
+- [Release notes](RELEASE_NOTES.md) and [changelog](CHANGELOG.md): v1.5.0 changes, package choices, and version history.
+- [Contributing](CONTRIBUTING.md): report a bug, suggest a feature, or improve documentation.
+- [Security and privacy](SECURITY.md): verify downloads and report security issues.
+- [Roadmap](IDEA.md): ideas under consideration, without release commitments.
+- [Repository guide](docs/PUBLIC_REPOSITORY.md): what lives in this public repository.
 
 ## Privacy and compatibility
 
-TubeNow keeps its profile and downloaded media on your computer. It does not
-operate a TubeNow account database or TubeNow analytics service. YouTube and
-external services still receive the requests needed for playback, protection
-updates and optional downloads.
+TubeNow stores its profile, settings, and downloaded media locally on your device. It operates no TubeNow account database or telemetry service. YouTube and external services still receive the requests required for playback, filter-list updates, and downloads.
 
-YouTube can change its player and advertisement delivery at any time. Filtering
-coverage varies by video, account and platform. A successful installation does
-not establish that every YouTube experiment will behave the same.
-
-The current packages do not include publisher signing or macOS notarization.
-Your operating system may display a warning. Use the official release page and
-verify the package checksum. See [security guidance](SECURITY.md).
+YouTube can change its player and ad delivery at any time; filtering and download availability vary by video, account, and platform. Current packages are not publisher-signed or macOS-notarized — use the official release page and verify `checksums.txt`.
 
 ## Feedback and source availability
 
-Report a problem through [GitHub Issues](https://github.com/benedictusrey/TubeNow/issues).
-Include the shell, version, operating system and steps to reproduce it. Remove
-account information, cookies and private paths from attachments.
+Report issues on [GitHub Issues](https://github.com/benedictusrey/TubeNow/issues) with your edition, version, OS, and reproduction steps (remove cookies or personal paths).
 
-This repository contains public documentation and artwork; GitHub Releases
-contains the installers. The implementation and engineering records remain
-private. See the [repository policy](docs/PUBLIC_REPOSITORY.md) and
-[contribution guide](CONTRIBUTING.md).
-
-TubeNow is independent software and has no affiliation with YouTube or Google.
-Use playback and downloads according to applicable terms, permissions and law.
-Dependencies keep their own licenses; the repository's [license](LICENSE) applies
-to material made available here.
+This repository holds public documentation and artwork; GitHub Releases holds the installers. Implementation source remains private. TubeNow is independent software with no affiliation with YouTube or Google.
 
 Maintained by [@benedictusrey](https://github.com/benedictusrey).
