@@ -1,15 +1,11 @@
-# TubeNow roadmap
+# Ideas for later
 
-This page collects possible improvements to the viewing experience. Both current
-editions are v1.1.2. These ideas are under consideration, with no committed release
-date. See the [changelog](CHANGELOG.md) for features that have shipped.
+Nothing here has a date. See the [changelog](CHANGELOG.md) for what has shipped.
 
-- Optional chronological browsing for subscriptions.
-- Chapter, transcript and keyboard navigation improvements.
-- Clearer playback diagnostics and accessibility improvements.
-- Broader native architecture support after platform testing.
-- Audio-focused viewing after separate media-lifecycle testing.
+- Subscriptions in order of time
+- Better chapters, transcripts and keyboard control
+- Clearer messages when a video does not play
+- ARM64 packages for Windows and Linux
+- A view for listening only
 
-Suggestions belong in GitHub Issues. Describe the viewing problem, your platform
-and the expected behavior. Keep account data and private engineering records
-outside public reports.
+Have an idea? [Open an issue](https://github.com/benedictusrey/TubeNow/issues/new).

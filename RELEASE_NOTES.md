@@ -1,26 +1,30 @@
 # TubeNow v1.5.0
 
-A quieter, borderless desktop home for YouTube with a built-in HTTP/2 Studio Downloader, embedded softcoded subtitles, Broadcast Studio UI, and local ad & tracker Shields — available in Tauri and Electron builds.
+A new look, a built-in downloader in both editions, and much faster videos.
 
 ## What's new
 
-- **Dedicated 32px Borderless Window (Default ON):** Native borderless chrome with flat minimize/maximize/close controls, instant Downloader and Settings access, pixel-aligned Watch/Home navigation drawers, and smooth Custom Feed scrolling.
-- **Built-In HTTP/2 Studio Downloader (Tauri):** Pure-Rust multi-stream downloader with 4 MB parallel HTTP/2 transfers, concurrent video+audio SABR fallback, live EMA speed, ETA, transferred bytes, throughput sparkline, and **default-on embedded softcoded subtitles (`mov_text`)** inside `.mp4` files (`Auto (Soft)`, per-language, `All`, or `Off`).
-- **Broadcast / Mastering Studio UI & 4 Surface Themes:** Unified redesign of the Downloader Mastering Deck, 2-pane Settings workbench (`Ctrl+,`), and dual-theme About card with Match YouTube, Light Studio, Deep Graphite, and Pure AMOLED themes.
-- **Hardened Reliability & Stability:** Fixed Win32 audio-session handle leak, exact vs estimated range safety, single-download concurrency guard with clean window-close/tray-quit cancellation, non-destructive Windows filenames (` (2)`), strict OAuth host allowlists, and live Settings-to-Tray synchronization.
-- **Persistent Monthly Protection Totals:** Local uBlock Origin + Brave `adblock-rust` protection counters persist across restarts and reset on the calendar month.
+- **New window:** a slim top bar, four themes and a new icon.
+- **Studio Downloader in Tauri and Electron:** choose the video quality or audio format, with subtitles you can switch on and off. No `yt-dlp` or Python needed.
+- **Faster:** videos start sooner in Electron, where most waited about five seconds before. Tauri on Windows starts faster and uses less memory.
+- **Better filtering:** it works from the first start, even offline, and the lists update every day.
+- **Sound:** a new audio engine in Tauri. A mute you set in the Windows Volume Mixer now stays.
+- **Fixed:** wrong totals after a restart, buttons hidden behind the top bar after fullscreen, and two copies of Tauri opening at once.
+
+See the [changelog](https://github.com/benedictusrey/TubeNow/blob/main/CHANGELOG.md) for the full list.
 
 ## Downloads
 
-Choose one build and the ZIP for your operating system, then extract it.
+Choose one edition and your system, then extract the ZIP. Not sure? Take Tauri.
 
-| Build | Windows x64 | macOS Intel + Apple Silicon | Linux x64 |
+| Edition | Windows x64 | macOS Intel + Apple silicon | Linux x64 |
 | --- | --- | --- | --- |
 | Tauri | TubeNow-Tauri-1.5.0-windows-x64.zip | TubeNow-Tauri-1.5.0-macos-universal.zip | TubeNow-Tauri-1.5.0-linux-x64.zip |
 | Electron | TubeNow-Electron-1.5.0-windows-x64.zip | TubeNow-Electron-1.5.0-macos-universal.zip | TubeNow-Electron-1.5.0-linux-x64.zip |
 
-Windows ZIPs contain setup EXE and MSI; choose one. macOS ZIPs contain a universal DMG. Linux ZIPs contain AppImage, DEB, and RPM; choose the format for your system. Windows/Linux ARM64 are not included. Verify your ZIP against `checksums.txt` from this release. Packages are not publisher-signed or macOS-notarized.
+- **Windows:** setup EXE or MSI. **Linux:** AppImage, DEB or RPM. Choose one.
+- **Saving video or MP3** needs [FFmpeg](https://ffmpeg.org/download.html).
+- **First start:** the apps are not signed with a paid certificate, so Windows and macOS may warn you. Check your ZIP against `checksums.txt`.
+- **macOS:** these apps passed automatic checks but have not been tried on a real Mac yet.
 
-If Tauri has playback problems, try Electron and [report the issue](https://github.com/benedictusrey/TubeNow/issues/new), including the build, OS, and reproduction steps without private account data.
-
-YouTube changes can affect compatibility and filtering. TubeNow is independent software, not affiliated with YouTube or Google.
+Something wrong? [Report it](https://github.com/benedictusrey/TubeNow/issues/new) with your edition and system. TubeNow is independent and not affiliated with YouTube or Google.

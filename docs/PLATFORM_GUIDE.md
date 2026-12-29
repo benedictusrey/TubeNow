@@ -1,65 +1,43 @@
-# Choose and install a TubeNow build
+# Install TubeNow
 
-Use this guide to compare editions, check system requirements and install the
-package for your computer. Both editions are available in
-[v1.1.2](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2).
+## 1. Choose an edition
 
-| Build | Current version | Browser runtime |
-| --- | --- | --- |
-| Tauri | v1.1.2 | System webview |
-| Electron | v1.1.2 | Bundled Chromium |
+Take **Tauri** if you are not sure: it is much smaller. Take **Electron** if Tauri has playback problems. You can install both.
 
-Choose Tauri for a smaller installation with a current system webview. Choose
-Electron for its bundled engine when system webview maintenance is uncertain.
-Memory use also depends on video quality and GPU decoding; these choices do
-not establish a fixed RAM requirement.
+## 2. Check your system
 
-## Platform requirements
+| System | You need |
+| --- | --- |
+| Windows | Windows 10 or 11, x64. Tauri also needs Microsoft Edge WebView2, which most PCs already have. |
+| macOS | An Intel or Apple silicon Mac |
+| Linux | x64, Ubuntu 24.04 or similarly recent. Tauri also needs WebKitGTK 4.1. |
 
-| Platform | Release scope | Tauri dependency |
-| --- | --- | --- |
-| Windows | Windows 10/11 x64 | Current Microsoft Edge WebView2 runtime |
-| macOS | Intel + Apple Silicon universal | System WebKit runtime |
-| Linux | x86_64 | WebKitGTK 4.1 and required desktop libraries |
+There are no ARM64 packages for Windows or Linux.
 
-Linux builds use Ubuntu 24.04. Older distributions may lack compatible runtime
-libraries. A DEB or RPM targets a package-manager family; it does not guarantee
-compatibility with every distribution in that family. AppImage includes media
-components but still uses operating-system libraries and may need FUSE support.
+## 3. Install
 
-Windows and Linux ARM64 packages are outside this release's scope. The word
-"universal" refers to the macOS application's two processor architectures.
+1. Download the ZIP for your edition and system from the [latest release](https://github.com/benedictusrey/TubeNow/releases/latest).
+2. [Check the file](../SECURITY.md#check-your-download), then extract it.
+3. Open **one** installer:
+   - **Windows:** the setup EXE or the MSI. If you update, use the same type as before, and quit TubeNow from its tray icon first.
+   - **macOS:** the DMG. If macOS blocks the first start, open System Settings → Privacy & Security and choose **Open Anyway**.
+   - **Linux:** the DEB or RPM for your system, or the AppImage. Make the AppImage executable first; it may need FUSE.
 
-## Installation
+The first start can take longer than later ones.
 
-1. Download your preferred build from [v1.1.2 on GitHub Releases](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2).
-2. Match the platform and architecture in the filename.
-3. Verify the ZIP against that release's checksum file, then extract it.
-4. Choose one installer: Windows setup EXE or MSI; macOS DMG; Linux AppImage,
-   DEB or RPM according to your system.
-5. Test a watch page, fullscreen, tray behavior and sign-in on your computer.
+## 4. Set up downloads (optional)
 
-For Linux AppImage, grant execute permission after extraction. If runtime or
-media dependencies are missing, follow your distribution's package guidance.
-Linux tray support depends on the desktop's status-icon/AppIndicator support.
-Windows taskbar playback controls are specific to Windows.
+Install [FFmpeg](https://ffmpeg.org/download.html) to save video or MP3. Other audio formats work without it. The Studio Downloader needs nothing else. Tauri can also use `yt-dlp` as a second way and asks before installing it.
 
-## Playback trouble
+If a long video stops early, sign in to YouTube inside TubeNow and try again. Save only what you have the right to save.
 
-Keep your webview and operating system current. Since Tauri v1.1.1, Shields offers
-a session repair action. It clears selected YouTube session data and opens the
-home page after confirmation. You may need to sign in again or restore preferences.
-The Windows playback fix is platform-specific; macOS/Linux keep their existing
-protection behavior.
+## If something goes wrong
 
-If Tauri still has playback or webview bugs, try
-[Electron v1.1.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0)
-and [report the Tauri issue](https://github.com/benedictusrey/TubeNow/issues/new).
-Include your operating system, architecture, Tauri version, webview version,
-public video link and reproduction steps. Do not attach cookies or account data.
+| Problem | Try this |
+| --- | --- |
+| A video does not start | Reload the page. If it keeps happening in Tauri, try the other edition. |
+| Tauri on Windows still has playback trouble | Open the Stats button beside the YouTube logo and use the session repair. You may need to sign in again. |
+| The window is empty | Quit from the tray icon and start again. |
+| No tray icon on Linux | Your desktop needs AppIndicator support. |
 
-## Optional downloads
-
-Accept the in-app `yt-dlp` setup prompt if you want video downloads and the tool
-is missing. Declining leaves downloads unavailable. Viewing works without it.
-Some formats need FFmpeg, and downloads require the relevant media permissions.
+Still stuck? [Report it](https://github.com/benedictusrey/TubeNow/issues/new) with your edition, version, system and the steps. Leave out cookies and account details.
