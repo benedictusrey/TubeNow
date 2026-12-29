@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banners/readme-banner.png" alt="TubeNow: YouTube in its own desktop window, for Windows, macOS and Linux" />
+  <img src="assets/banners/01-hero-banner.png" alt="TubeNow — Desktop YouTube client with borderless UI, built-in Studio Downloader, local ad filtering, and four themes" />
 </p>
 
 <p align="center">
@@ -10,65 +10,82 @@
 
 # TubeNow
 
-TubeNow puts YouTube in its own desktop window. It filters ads and trackers on your computer, keeps playing in the background, and saves videos with a built-in downloader.
+YouTube in its own desktop window—with local ad and tracker filtering, background tray playback, and a built-in downloader.
 
-**[Download TubeNow](https://github.com/benedictusrey/TubeNow/releases/latest)** · [Installation guide](docs/PLATFORM_GUIDE.md) · [What's new](CHANGELOG.md)
+**[Download v1.5.0](https://github.com/benedictusrey/TubeNow/releases/latest)** · [Install guide](docs/PLATFORM_GUIDE.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-> [!NOTE]
-> This page describes **v1.5.0**, which is being prepared. Until it is published, the download link gives you the previous version.
-
-## What it does
-
-- **Its own window.** A slim top bar, four themes, and Back, Refresh and Stats buttons beside the YouTube logo.
-- **Ad and tracker filtering.** It runs on your computer, with monthly totals you can check.
-- **Background playback.** Close the window to the tray and keep listening. On Windows, the taskbar has playback buttons.
-- **Studio Downloader.** Save video up to the highest quality YouTube offers, or only the audio, with subtitles you can switch on and off.
-- **Your default quality.** 1080p at first; change it in Settings.
+## Highlights
 
 <p align="center">
-  <img src="assets/branding/studio-downloader.png" width="820" alt="The Studio Downloader showing the available video qualities, audio tracks and subtitles for Big Buck Bunny" />
+  <img src="assets/banners/02-highlights-banner.png" alt="TubeNow v1.5.0 highlights: borderless window with themes, built-in Studio Downloader, and local ad filtering" />
+</p>
+
+- **Borderless window:** slim top bar, four surface themes, and quick Back, Refresh, and Stats buttons beside the YouTube logo.
+- **Built-in Studio Downloader:** save video up to the highest quality YouTube offers (up to 4K) or audio-only (M4A, Opus, MP3) with toggleable subtitles—no `yt-dlp` or Python required.
+- **Local ad & tracker filtering:** works from first launch (even offline), updates filter lists daily, and tracks monthly totals.
+- **Background playback:** close to the system tray and keep listening, with Windows taskbar playback controls.
+
+## Everyday Features
+
+<p align="center">
+  <img src="assets/banners/03-features-banner.png" alt="TubeNow everyday features: borderless precision, four themes, background audio and tray controls, and lightweight performance" />
+</p>
+
+- **Four themes:** switch surface themes anytime in Settings (`Ctrl + ,`).
+- **1080p default quality:** starts at 1080p out of the box; adjust in Settings.
+- **Tray & taskbar controls:** play, pause, and skip without reopening the window.
+- **Side-by-side editions:** install Tauri and Electron together, each with its own profile and stats.
+
+## Studio Downloader & Shield
+
+<p align="center">
+  <img src="assets/banners/04-intrinsic-features-banner.png" alt="TubeNow Studio Downloader and Shield architecture overview" />
+</p>
+
+Both editions include the native **Studio Downloader** and local **Shield** filtering. Pick your exact video resolution, audio format, and subtitle tracks directly inside the app.
+
+<p align="center">
+  <img src="assets/branding/studio-downloader.png" width="820" alt="Studio Downloader showing available video qualities, audio tracks, and subtitles for Big Buck Bunny" />
   <br /><sub>Studio Downloader. Video shown: <a href="https://peach.blender.org/">Big Buck Bunny</a>, © Blender Foundation, CC BY 3.0.</sub>
 </p>
 
-## Which one should I choose?
+## Choose an Edition
 
-Both editions have the same main features. You can install them side by side.
+Both editions share the same core features. Not sure? Start with **Tauri**.
 
 | | Tauri | Electron |
 | --- | --- | --- |
-| **Best for** | Most people | When Tauri has playback problems |
-| **Windows installer** | about 8–11 MB | about 111–126 MB |
-| **Browser engine** | The one in your system | Its own Chromium |
-| **Filtering** | uBlock Origin on Windows; Brave's `adblock-rust` elsewhere | Brave's `adblock-rust` |
+| **Best for** | Most users | Fallback if Tauri has playback issues |
+| **Windows installer** | ~8–11 MB | ~111–126 MB |
+| **Browser engine** | System WebView | Bundled Chromium |
+| **Filtering** | uBlock Origin (Windows) · Brave `adblock-rust` (macOS/Linux) | Brave `adblock-rust` |
 
-| Your computer | Files in the ZIP |
+| Platform | Files inside the ZIP |
 | --- | --- |
-| Windows 10 or 11, x64 | Setup EXE and MSI (choose one) |
-| macOS, Intel or Apple silicon | DMG |
-| Linux, x64 | AppImage, DEB and RPM (choose one) |
-
-## Good to know
-
-- **First start:** the apps are not signed with a paid certificate, so Windows and macOS may warn you. Download only from this page and [check the file](SECURITY.md#check-your-download).
-- **macOS:** the v1.5.0 apps have not been tried on a real Mac yet. [Tell us](https://github.com/benedictusrey/TubeNow/issues/new) how it goes.
-- **Downloads:** saving video or MP3 needs [FFmpeg](https://ffmpeg.org/download.html). Other audio formats do not. Save only what you have the right to save.
-- **YouTube changes often:** filtering or downloads can stop working until an update.
+| Windows 10/11 (x64) | Setup EXE and MSI (pick one) |
+| macOS (Intel + Apple silicon) | Universal DMG |
+| Linux (x64) | AppImage, DEB, and RPM (pick one) |
 
 ## Shortcuts
 
 | Keys | Action |
 | --- | --- |
-| `F` or `F11` | Fullscreen |
-| `Esc` | Leave fullscreen |
+| `F` or `F11` | Toggle fullscreen |
+| `Esc` | Exit fullscreen |
 | `Alt` + `←` | Back |
 | `Ctrl` + `,` | Settings |
 
-## Privacy
+## Good to Know
 
-TubeNow has no accounts, analytics or telemetry. Your settings, sign-in and totals stay on your computer. YouTube and the filter-list servers still receive the requests they need to work.
+- **First launch:** installers are unsigned, so Windows or macOS may show a warning. Download only from this repository and [verify the SHA-256 checksum](SECURITY.md#check-your-download).
+- **macOS:** v1.5.0 passed automated build and packaging checks, but has not been tested on a physical Mac yet. [Feedback welcome](https://github.com/benedictusrey/TubeNow/issues/new).
+- **Downloads:** saving video or MP3 requires [FFmpeg](https://ffmpeg.org/download.html); other audio formats work without it. Download only content you have the right to save.
+- **YouTube updates:** YouTube changes frequently, so filtering or downloads may occasionally need an update.
 
-## Help
+## Privacy & Help
 
-[Report a problem](https://github.com/benedictusrey/TubeNow/issues/new) with your edition (Tauri or Electron), version and system. Leave out account details and private links.
+No accounts, analytics, or telemetry—your sign-in, settings, and totals stay on your computer. YouTube and filter-list servers receive only the requests required to function.
 
-<sub>This repository holds the installers and guides; the source code is private. TubeNow is independent and not affiliated with YouTube or Google. Made by <a href="https://github.com/benedictusrey">@benedictusrey</a>.</sub>
+Found a bug? [Open an issue](https://github.com/benedictusrey/TubeNow/issues/new) with your edition (Tauri or Electron), version, and OS. Omit account details and private links.
+
+<sub>This repository hosts installers and guides; the source code is private. TubeNow is independent and not affiliated with YouTube or Google. Made by <a href="https://github.com/benedictusrey">@benedictusrey</a>.</sub>

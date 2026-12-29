@@ -1,48 +1,48 @@
 # Changelog
 
-What changed for you in each version. Installers are on the [releases page](https://github.com/benedictusrey/TubeNow/releases).
+User-facing changes for each release. Installers are on the [releases page](https://github.com/benedictusrey/TubeNow/releases).
 
-## v1.5.0 (in preparation)
+## [v1.5.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.5.0) (2026-12-29)
 
 **New**
 
-- A slim top bar with Downloader and Settings, four themes and a new icon.
-- Studio Downloader in both editions: every quality YouTube offers up to 4K, audio as M4A, Opus or MP3, and subtitles you can switch on and off. It replaces `yt-dlp` and Python in Electron. Video and MP3 need FFmpeg.
-- New audio engine in Tauri. A mute you set in the Windows Volume Mixer stays.
-- Tauri shows the running window when you start it again.
+- Slim top bar with quick Downloader and Settings access, four themes, and a new icon.
+- Built-in Studio Downloader in both editions: video up to 4K, audio as M4A, Opus, or MP3, and toggleable subtitles. Replaces `yt-dlp` and Python in Electron (video and MP3 require FFmpeg).
+- New Tauri audio engine; mutes set in the Windows Volume Mixer now persist.
+- Single-instance Tauri launch: starting TubeNow again focuses the running window.
 
 **Faster**
 
-- Electron: videos start sooner, and the app and its Downloader open at once.
-- Tauri on Windows: faster start and lower memory use.
-- Tauri on macOS and Linux: the same YouTube filter rules that made Electron faster.
+- **Electron:** videos start immediately (no 5-second wait), and the app and Downloader open without delay.
+- **Tauri (Windows):** faster startup and lower memory usage.
+- **Tauri (macOS & Linux):** added uBlock YouTube page rules for faster video starts.
 
 **Fixed**
 
-- Filtering works from the first start, even offline, and the lists update every day.
-- TubeNow Stats no longer counts old requests again after a restart. Tauri on Windows starts its monthly count again once.
-- The Back, Refresh and Stats buttons keep their place after fullscreen.
-- YouTube's "Experiencing interruptions?" message is removed (English only).
-- Electron on Windows no longer crashes when you quit.
-- Tauri on macOS and Linux no longer opens stray browser tabs.
+- Filtering works from first launch, even offline, with daily filter-list updates.
+- Stats no longer double-count blocked requests after a restart (Windows Tauri resets its monthly total once).
+- Back, Refresh, and Stats buttons stay properly positioned after fullscreen.
+- Removed YouTube's "Experiencing interruptions?" snackbar (English).
+- Fixed Electron quit crashes on Windows.
+- Fixed stray external browser tabs opening in Tauri on macOS and Linux.
 
 ## [v1.1.2](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.2) (2026-10-06)
 
-- Better playback in Tauri on Windows, and a better connection in Electron on Windows.
-- Monthly filtering totals in both editions. They reset each calendar month.
-- Tauri and Electron install side by side, each with its own profile and totals.
+- Improved playback in Tauri on Windows and networking in Electron on Windows.
+- Persistent monthly filtering totals in both editions, resetting each calendar month.
+- Side-by-side Tauri and Electron installs with separate profiles and totals.
 
 ## [v1.1.1](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.1) (Tauri only)
 
-- Fixed blank or black videos on Windows.
-- New session repair: it clears some YouTube cookies after you confirm. You may need to sign in again.
-- Counters for blocked requests and trackers on Windows.
+- Fixed blank or black video playback on Windows.
+- Added session repair (clears YouTube cookies after confirmation).
+- Added blocked request and tracker counters on Windows.
 
 ## [v1.1.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.1.0)
 
 - Clearer live chat and pinned comments in fullscreen.
-- Smoother fullscreen in Electron.
+- Smoother fullscreen transitions in Electron.
 
 ## [v1.0.0](https://github.com/benedictusrey/TubeNow/releases/tag/v1.0.0)
 
-- First version: Tauri and Electron, local filtering, sign-in that stays, tray controls, fullscreen and 1080p by default.
+- Initial release: Tauri and Electron editions, local filtering, persistent sign-in, tray controls, fullscreen, and 1080p default quality.

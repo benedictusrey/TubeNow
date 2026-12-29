@@ -1,30 +1,30 @@
 # TubeNow v1.5.0
 
-A new look, a built-in downloader in both editions, and much faster videos.
+Refreshed borderless UI, built-in Studio Downloader in both editions, and faster playback.
 
-## What's new
+## What's New
 
-- **New window:** a slim top bar, four themes and a new icon.
-- **Studio Downloader in Tauri and Electron:** choose the video quality or audio format, with subtitles you can switch on and off. No `yt-dlp` or Python needed.
-- **Faster:** videos start sooner in Electron, where most waited about five seconds before. Tauri on Windows starts faster and uses less memory.
-- **Better filtering:** it works from the first start, even offline, and the lists update every day.
-- **Sound:** a new audio engine in Tauri. A mute you set in the Windows Volume Mixer now stays.
-- **Fixed:** wrong totals after a restart, buttons hidden behind the top bar after fullscreen, and two copies of Tauri opening at once.
+- **Refreshed UI:** slim top bar, four surface themes, and a new icon.
+- **Studio Downloader (Tauri & Electron):** pick video quality up to 4K, audio-only (M4A, Opus, MP3), and toggleable subtitles—no `yt-dlp` or Python needed.
+- **Faster startup & playback:** eliminated the ~5-second video start delay in Electron; faster startup and lower memory use in Tauri on Windows.
+- **Stronger filtering:** active from first launch (even offline), with daily filter-list updates and uBlock YouTube rules on macOS/Linux.
+- **Audio improvements (Tauri):** new audio engine; mutes set in the Windows Volume Mixer now persist.
+- **Bug fixes:** accurate monthly totals across restarts, floating buttons stay aligned after fullscreen, single-instance Tauri launch, and removal of Electron quit crashes on Windows.
 
-See the [changelog](https://github.com/benedictusrey/TubeNow/blob/main/CHANGELOG.md) for the full list.
+Full list in [CHANGELOG.md](https://github.com/benedictusrey/TubeNow/blob/main/CHANGELOG.md).
 
 ## Downloads
 
-Choose one edition and your system, then extract the ZIP. Not sure? Take Tauri.
+Pick your edition and OS, then extract the ZIP. Not sure? Choose **Tauri**.
 
-| Edition | Windows x64 | macOS Intel + Apple silicon | Linux x64 |
+| Edition | Windows x64 | macOS (Intel + Apple silicon) | Linux x64 |
 | --- | --- | --- | --- |
-| Tauri | TubeNow-Tauri-1.5.0-windows-x64.zip | TubeNow-Tauri-1.5.0-macos-universal.zip | TubeNow-Tauri-1.5.0-linux-x64.zip |
-| Electron | TubeNow-Electron-1.5.0-windows-x64.zip | TubeNow-Electron-1.5.0-macos-universal.zip | TubeNow-Electron-1.5.0-linux-x64.zip |
+| **Tauri** | `TubeNow-Tauri-1.5.0-windows-x64.zip` | `TubeNow-Tauri-1.5.0-macos-universal.zip` | `TubeNow-Tauri-1.5.0-linux-x64.zip` |
+| **Electron** | `TubeNow-Electron-1.5.0-windows-x64.zip` | `TubeNow-Electron-1.5.0-macos-universal.zip` | `TubeNow-Electron-1.5.0-linux-x64.zip` |
 
-- **Windows:** setup EXE or MSI. **Linux:** AppImage, DEB or RPM. Choose one.
-- **Saving video or MP3** needs [FFmpeg](https://ffmpeg.org/download.html).
-- **First start:** the apps are not signed with a paid certificate, so Windows and macOS may warn you. Check your ZIP against `checksums.txt`.
-- **macOS:** these apps passed automatic checks but have not been tried on a real Mac yet.
+- **Installers:** Windows includes EXE and MSI; Linux includes AppImage, DEB, and RPM (choose one).
+- **FFmpeg:** required for video and MP3 downloads ([download FFmpeg](https://ffmpeg.org/download.html)); other audio formats need nothing extra.
+- **Unsigned binaries:** Windows/macOS may warn on first run. Verify your ZIP against `checksums.txt`.
+- **macOS:** passed automated checks; not yet tested on a physical Mac.
 
-Something wrong? [Report it](https://github.com/benedictusrey/TubeNow/issues/new) with your edition and system. TubeNow is independent and not affiliated with YouTube or Google.
+Questions or bugs? [Open an issue](https://github.com/benedictusrey/TubeNow/issues/new) with your edition and OS. TubeNow is independent and not affiliated with YouTube or Google.
