@@ -1,16 +1,22 @@
 <p align="center">
-  <img src="assets/banners/01-hero-banner.png" alt="TubeNow — Desktop YouTube client with borderless UI, built-in Studio Downloader, local ad filtering, and four themes" />
+  <img src="assets/banners/01-hero-banner.png" alt="TubeNow: Desktop YouTube client with borderless UI, built-in Studio Downloader, local ad filtering, and four themes" />
 </p>
 
 <p align="center">
   <a href="https://github.com/benedictusrey/TubeNow/releases/latest"><img src="https://img.shields.io/github/v/release/benedictusrey/TubeNow?style=flat-square&label=Release&color=c81438" alt="Latest release" /></a>
   <a href="https://github.com/benedictusrey/TubeNow/releases"><img src="https://img.shields.io/github/downloads/benedictusrey/TubeNow/total?style=flat-square&label=Downloads&color=2b3140" alt="Total downloads" /></a>
-  <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-2b3140?style=flat-square" alt="Windows, macOS and Linux" />
+  <a href="https://github.com/benedictusrey/TubeNow/releases/latest"><img src="https://img.shields.io/github/release-date/benedictusrey/TubeNow?style=flat-square&label=Updated&color=2b3140" alt="Release date" /></a>
+  <a href="https://github.com/benedictusrey/TubeNow/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/TubeNow?style=flat-square&label=Stars&color=2b3140" alt="GitHub stars" /></a>
+  <br />
+  <img src="https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux-2b3140?style=flat-square" alt="Windows, macOS and Linux" />
+  <img src="https://img.shields.io/badge/Editions-Tauri%20%7C%20Electron-2b3140?style=flat-square" alt="Tauri and Electron editions" />
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/benedictusrey/TubeNow?style=flat-square&label=License&color=2b3140" alt="MIT License" /></a>
+  <a href="https://buymeacoffee.com/benedictusrey"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-2b3140?style=flat-square&logo=githubsponsors&logoColor=ea4aaa" alt="Sponsor on Buy Me a Coffee" /></a>
 </p>
 
 # TubeNow
 
-YouTube in its own desktop window—with local ad and tracker filtering, background tray playback, and a built-in downloader.
+YouTube in its own desktop window, with local ad and tracker filtering, background tray playback, and a built-in downloader.
 
 **[Download v1.5.0](https://github.com/benedictusrey/TubeNow/releases/latest)** · [Install guide](docs/PLATFORM_GUIDE.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
@@ -21,7 +27,7 @@ YouTube in its own desktop window—with local ad and tracker filtering, backgro
 </p>
 
 - **Borderless window:** slim top bar, four surface themes, and quick Back, Refresh, and Stats buttons beside the YouTube logo.
-- **Built-in Studio Downloader:** save video up to the highest quality YouTube offers (up to 4K) or audio-only (M4A, Opus, MP3) with toggleable subtitles—no `yt-dlp` or Python required.
+- **Built-in Studio Downloader:** save video up to the highest quality YouTube offers (up to 4K) or audio-only (M4A, Opus, MP3) with toggleable subtitles, no `yt-dlp` or Python required.
 - **Local ad & tracker filtering:** works from first launch (even offline), updates filter lists daily, and tracks monthly totals.
 - **Background playback:** close to the system tray and keep listening, with Windows taskbar playback controls.
 
@@ -56,7 +62,7 @@ Both editions share the same core features. Not sure? Start with **Tauri**.
 | | Tauri | Electron |
 | --- | --- | --- |
 | **Best for** | Most users | Fallback if Tauri has playback issues |
-| **Windows installer** | ~8–11 MB | ~111–126 MB |
+| **Windows installer** | ~8 to 11 MB | ~111 to 126 MB |
 | **Browser engine** | System WebView | Bundled Chromium |
 | **Filtering** | uBlock Origin (Windows) · Brave `adblock-rust` (macOS/Linux) | Brave `adblock-rust` |
 
@@ -84,7 +90,7 @@ Both editions share the same core features. Not sure? Start with **Tauri**.
 
 ## Privacy & Help
 
-No accounts, analytics, or telemetry—your sign-in, settings, and totals stay on your computer. YouTube and filter-list servers receive only the requests required to function.
+No accounts, analytics, or telemetry; your sign-in, settings, and totals stay on your computer. YouTube and filter-list servers receive only the requests required to function.
 
 Found a bug? [Open an issue](https://github.com/benedictusrey/TubeNow/issues/new) with your edition (Tauri or Electron), version, and OS. Omit account details and private links.
 

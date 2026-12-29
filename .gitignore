@@ -9,6 +9,9 @@
 !/SECURITY.md
 !/LICENSE
 !/IDEA.md
+!/.github/
+/.github/*
+!/.github/FUNDING.yml
 !/docs/
 /docs/*
 !/docs/PLATFORM_GUIDE.md

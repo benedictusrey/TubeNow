@@ -5,7 +5,7 @@ Refreshed borderless UI, built-in Studio Downloader in both editions, and faster
 ## What's New
 
 - **Refreshed UI:** slim top bar, four surface themes, and a new icon.
-- **Studio Downloader (Tauri & Electron):** pick video quality up to 4K, audio-only (M4A, Opus, MP3), and toggleable subtitles—no `yt-dlp` or Python needed.
+- **Studio Downloader (Tauri & Electron):** pick video quality up to 4K, audio-only (M4A, Opus, MP3), and toggleable subtitles, no `yt-dlp` or Python needed.
 - **Faster startup & playback:** eliminated the ~5-second video start delay in Electron; faster startup and lower memory use in Tauri on Windows.
 - **Stronger filtering:** active from first launch (even offline), with daily filter-list updates and uBlock YouTube rules on macOS/Linux.
 - **Audio improvements (Tauri):** new audio engine; mutes set in the Windows Volume Mixer now persist.
